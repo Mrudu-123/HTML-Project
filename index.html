@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang = "en">
+    
+    <head>
+        <meta charset = "UTF-8">
+        <meta name="author" content="Mrdula">
+        <meta name="description" content="I learn everything here">
+        <title>My First Web Page</title>
+        <link rel="icon" href="index.html">
+        <link rel="stylesheet" href="style.css">
+        <style>
+            html{
+                font-size: 22px;
+            }
+            body{
+                background-color: #333;
+                color: whitesmoke;
+            }
+        </style>
+    </head>
+    
+    <body>
+        
+        
+        <hr>
+        <header>
+        <h1>Hellow world!</h1>
+        <nav>
+            <ul>
+                <li>
+                    <a href="#html">learning html</a>
+                </li>
+                <li>
+                    <a href="#vacation">planning vacation</a>
+                    
+                </li>
+                <li>
+                    <a href="#contact">Contact me</a>
+                </li>
+            </ul>
+        </nav>
+        </header>
+        <hr>
+        <main>
+        <article id="html">
+            <img src="image/html.png" alt="HTML5 logo"
+            title="I am learning HTML5" width="300" height="300">
+        <h2>I'm ready to learn html</h2>
+        <p>This is my first web page</p>
+
+        <h3>My schedule</h3>
+        <ol>
+        <li>....I wake up and strat html....</li>
+        <li>....I watch free code camp</li>
+        <li>....I practice doing some websites</li>
+        <li>....I visited <abbr title="Code With Harry"><a href="https://www.codewithharry.com/">CWH</a></abbr> bofore this</li>
+        </ol>
+        </article>
+        <hr>
+        <table>
+
+            <caption>My schedule</caption>
+            <thead>
+
+            <tr>
+                <th>&nbsp;</th>
+                <th scope="col">time</th>
+                <th scope="col">activity</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <th>morning</th>
+                <td>
+                    <time datetime="10:00">10am</time>-<time datetime="12:00">12pm</time>
+                </td>
+                
+                <td>study html</td>
+            </tr>
+            <tr>
+                <th>break</th>
+                <td>
+                    <time datetime="12:00">12pm</time>-<time datetime="13:00">1pm</time>
+                </td>
+                <td>luch time</td>
+            </tr>     
+            <tr>
+                <th>afternoon</th>
+                <td>
+                    <time datetime="13:00">1pm</time>-<time datetime="17:00">5pm</time>
+                </td>
+                <td>study dsa</td>
+            </tr>
+            <tr >
+                <th>evening</th>
+                <td rowspan="2">All other times</td>
+                <td>free time</td>
+            </tr>
+            <tr>
+                <th>night</th>
+                <td>sleep</td>
+            </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="3">All the remaining day I'll just do 3 things theay are:sleeping. waking up,bathing,eating and coding</td>
+                </tr>
+            </tfoot>
+        </table>
+        <hr>
+        <article id="vacation">
+            <h4>Planning for a vacation</h4>
+            <figure>
+            <img src="image/vacation.jpg" alt="My vacation" title="orange on orange" width="200" height="200">
+            <figcaption>
+                vacation with orange
+                <code>&lt;h1&gt;Hellow world!&lt;h1&gt;</code>
+            </figcaption>
+            </figure>
+       
+        <ul>
+        <li><p>I've been working so hard..I <em>really need a getaway</em> </p></li>
+        
+
+        <li><p>As I'm in mysuru I want to visit chamundi hill</p></li>
+       
+        
+        <li><p>I want to tell you something</p>
+        <address>
+            <!-- TODO:add some spaces-->
+            today I ride car. while driving a girl arrived in the middle for throwing something <br>but 
+            she stopped in the middle and also she was very near to my car
+        </address>
+        </li>
+        </ul>
+        <aside>
+            <details>
+                <summary>guess the <mark> number of hours</mark> I code</summary>
+                <p>approximately 1-2hr...bt I have to increase my coding hours...because companies are coming for hiring</p>
+            </details>
+        </aside>
+        </article>
+        </main>
+        <hr>
+        
+        <hr>
+        <footer>
+        &lt;&lt;&lt;&copy;<a href="about.html">Mrudula B M</a> &gt;&gt;&gt;
+        <hr>
+        <h3>Places I want to avoid</h3>
+        <dl>
+            <dt>sea shore</dt>
+            <dd>coastal areas which are too <strong>hot!</strong></dd>
+            <dt>uttar karnataka</dt>
+            <dd>these are also hot</dd>
+            <dt>north India</dt>
+            <dd>these areas are also hot</dd>
+            
+        </dl>
+        
+        <article id="contact">
+            <h4>Contact me</h4>
+            <p>I'm always ready to here you</p>
+            <form action="https://httpbin.org/get" method="get">
+                <fieldset>
+                    <legend>Personal Info</legend>
+                <p>
+                    <label for="firstName">FirstName:</label>
+                    <input type="text" name="firstName" id="firstName" placeholder="kumbhakonam" 
+                    autocomplete="on" required autofocus>
+                </p>
+                <p>
+                    <label for="lasttName">LastName:</label>
+                    <input type="text" name="lasttName" id="lasttName" placeholder="shashidhar" 
+                    autocomplete="on" required>
+                </p>
+                <p>
+                   <label for="password">Password:</label>
+                    <input type="password" name="password" id="password" placeholder="your secret" 
+                     required> 
+                </p>
+                <p><label for="phone">Phone:</label>
+                    <input type="tel" name="phone" id="phone" placeholder="555"
+                    pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+                     required>
+
+                </p>
+                <p><label for="decade">FavotiteDecade:</label>
+                    <input type="number" name="decade" id="decade" 
+                    min="1960" max="2020"  step="10" value="1980">
+                </p>
+                <p>
+                    <label for="tea">Favotite Tea</label>
+                    <select name="tea" id="tea" multiple size="5">
+                        <optgroup label="teas">
+                        <option value="normal tea" selected>Normal tea</option>
+                        </optgroup>
+                        <optgroup label="Healthy tea">
+                        <option value="green tea">Green tea</option>
+                        <option value="lemon tea">Lemon tea</option>
+                        <option value="ginger tea">Ginger tea</option>
+                        <option value="special tea">Special tea</option>
+                        </optgroup>
+                    </select>
+                </p>
+                <!-- <p>
+                    <label for="favotite tea">Favotite tea</label>
+                    <input type="text" name="Tea" id="Tea" list="Tea-list">
+                    <datalist id="Tea-list">
+                        <option value="normal tea">
+                        <option value="specail tea">
+                        <option value="greeb tea">
+                        <option value="lemon tea">
+                        <option value="ginger tea">
+                        <option value="others">
+                    </datalist>
+                </p> -->
+                </fieldset>
+                <br>
+                <fieldset>
+                    <p>
+                        <input type="radio" name="food" id="burger" value="burger">
+                        <label for="burger">Burger</label>
+                    </p>
+                    <p>
+                        <input type="radio" name="food" id="pizza" value="pizza">
+                        <label for="pizza">Pizza</label>
+                    </p>
+                    <p>
+                        <input type="radio" name="food" id="other" value="other">
+                        <label for="other">Other</label>
+                    </p>
+                </fieldset>
+                <br>
+                <fieldset>
+                    <legend>Do you have pets?</legend>
+                    <p>
+                        <input type="checkbox" name="cow" id="cow" value="cow">
+                        <label for="cow">Cow</label>
+                    </p>
+                    <p>
+                        <input type="checkbox" name="cat" id="cat" value="cat">
+                        <label for="cat">Cat</label>
+                    </p>
+                    <p>
+                        <input type="checkbox" name="dog" id="dog" value="dog">
+                        <label for="dog">Dog</label>
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>Text me a messege</legend>
+                    <label for="messege">Your text</label>
+                    <br>
+                    <textarea name="messege" id="messege" cols="30" rows="10" placeholder="Type your messege here"></textarea>
+
+                </fieldset>
+                <br>
+                <button type="button">Submit</button>
+                <button type="reset">Reset</button>
+            </form>
+        </article>
+        </footer>
+        <a href="#">back to top</a>
+    </body>
+    
+</html>
